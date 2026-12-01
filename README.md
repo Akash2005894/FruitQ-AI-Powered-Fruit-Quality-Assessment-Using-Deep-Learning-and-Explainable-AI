@@ -228,5 +228,5 @@ This produces localized heatmaps highlighting the exact pixels driving the predi
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 
-- **Developer**: [Varun Hirthik](https://github.com/varunhirthik)
+- **Developer**: Akash B
 - **Dataset Credit**: FruitNet Research Community

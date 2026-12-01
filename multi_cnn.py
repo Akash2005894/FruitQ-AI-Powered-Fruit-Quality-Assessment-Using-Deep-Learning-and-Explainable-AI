@@ -780,8 +780,7 @@ with st.sidebar:
     st.markdown(
         "<div style='text-align:center;font-size:0.7rem;color:rgba(255,255,255,0.25);'>"
         "FruitQ-GradeX &copy; 2026<br>"
-        '<a href="https://github.com/varunhirthik/Fruitq" style="color:rgba(255,255,255,0.3);">'
-        "GitHub</a>"
+        "Developed by Akash B"
         "</div>",
         unsafe_allow_html=True,
     )
